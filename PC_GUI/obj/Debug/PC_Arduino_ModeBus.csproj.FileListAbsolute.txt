@@ -1,0 +1,52 @@
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csprojAssemblyReference.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.Form1.resources
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.Properties.Resources.resources
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.GenerateResource.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.CoreCompileInputs.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.exe.config
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.exe
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.pdb
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\bin\Debug\NModbus4.dll
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\bin\Debug\NModbus4.xml
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.CopyComplete
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.exe
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\동아리지도\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.pdb
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.exe.config
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.exe
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\bin\Debug\PC_Arduino_ModeBus.pdb
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\bin\Debug\NModbus4.dll
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\bin\Debug\NModbus4.xml
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csprojAssemblyReference.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.Form1.resources
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.Properties.Resources.resources
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.GenerateResource.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.CoreCompileInputs.cache
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.csproj.CopyComplete
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.exe
+D:\OneDriveTemp\OneDrive - 한국폴리텍대학\강의\2022년 1학기\공장자동화제어실무\PC_Mobus_Arduino\PC_Arduino_ModeBus\obj\Debug\PC_Arduino_ModeBus.pdb
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\bin\Debug\PC_Arduino_ModeBus.exe.config
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\bin\Debug\PC_Arduino_ModeBus.exe
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\bin\Debug\PC_Arduino_ModeBus.pdb
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\bin\Debug\NModbus4.dll
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\bin\Debug\NModbus4.xml
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csprojAssemblyReference.cache
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.Form1.resources
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.Properties.Resources.resources
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.GenerateResource.cache
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.CoreCompileInputs.cache
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.CopyComplete
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.exe
+C:\Users\patch\Downloads\PC_Mobus_Arduino\PC_GUI\obj\Debug\PC_Arduino_ModeBus.pdb
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\bin\Debug\PC_Arduino_ModeBus.exe.config
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\bin\Debug\PC_Arduino_ModeBus.exe
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\bin\Debug\PC_Arduino_ModeBus.pdb
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\bin\Debug\NModbus4.dll
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\bin\Debug\NModbus4.xml
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.AssemblyReference.cache
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.Form1.resources
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.Properties.Resources.resources
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.GenerateResource.cache
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.CoreCompileInputs.cache
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.csproj.CopyComplete
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.exe
+E:\OneDrive - 한국폴리텍대학\backup\융합프로젝트 스마트팜\PC_GUI\obj\Debug\PC_Arduino_ModeBus.pdb
